@@ -14,9 +14,17 @@ Both use *semantic versioning*, `MAJOR.MINOR.PATCH`, for example `1.0.2`:
 
 | Part that changes | Example | Meaning |
 |---|---|---|
-| PATCH | 1.0.1 → 1.0.2 | Bug fixes only |
-| MINOR | 1.0.2 → 1.1.0 | New features; existing analyses keep working |
-| MAJOR | 1.1.0 → 2.0.0 | Big changes; results or files may differ from earlier versions |
+| PATCH | 1.0.1 → 1.0.2 | Bug fixes |
+| MINOR | 1.0.2 → 1.1.0 | New features and improvements; your settings and input files keep working |
+| MAJOR | 1.1.0 → 2.0.0 | Big changes; settings, input files or output files may need attention |
+
+:::note New numbers, same biology
+A new TACTIC version can give your zOTUs or SOTUs other numbers, for example `SOTU12` in one version and `SOTU15`
+in the next. These numbers are only names inside one analysis, like tube labels: new numbers on their own change
+nothing in the bacteria found, their taxonomy, their abundances or your diversity results. To compare two analyses, match them by
+taxonomy or sequence, not by number. The few changes that do affect results are listed, with how strong they are,
+under **Changes that affect your results** in the TACTIC changelog (see below).
+:::
 
 Versions with a suffix such as `1.0.2-rc.1` are **release candidates**: test versions before a final release.
 Don't use them for analyses you rely on.
@@ -94,9 +102,12 @@ changelog has every detail.
 3. Read every section from the newest version **down to the one just above yours**. Together they are everything
    that changed since your version.
 4. Pay special attention to:
-   - **Upgrade notes**: things that happen once after updating, for example a one-time new download.
-   - **Changed** and **Removed** entries in TACTIC: they can affect your results or the output files.
-     Example: TACTIC 1.0.0 added the `-8Levels` taxonomy files and the `PICRUSt2-Inputs/` folder.
+   - in BiotaWiz, the **Upgrade note**: something that happens once after updating, for example a one-time new
+     download;
+   - in TACTIC, the part **Changes that affect your results** at the end of each version. Its table lists every
+     change that can make your numbers, taxonomy or files differ, how strong the effect is (**Effect**, from
+     1 Very low to 5 Very high), who it affects, and whether you can get the old result back. Example: TACTIC 1.0.0
+     added the `-8Levels` taxonomy files and the `PICRUSt2-Inputs/` folder.
 
 :::tip Comparing with an older analysis
 If you rerun old data with a newer TACTIC version and the numbers differ, check the TACTIC changelog between the
