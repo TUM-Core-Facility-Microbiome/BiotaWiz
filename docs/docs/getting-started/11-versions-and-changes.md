@@ -22,7 +22,8 @@ Both use *semantic versioning*, `MAJOR.MINOR.PATCH`, for example `1.0.2`:
 A new TACTIC version can give your zOTUs or SOTUs other numbers, for example `SOTU12` in one version and `SOTU15`
 in the next. These numbers are only names inside one analysis, like tube labels: new numbers on their own change
 nothing in the bacteria found, their taxonomy, their abundances or your diversity results. To compare two analyses, match them by
-taxonomy or sequence, not by number. The few changes that do affect results are listed, with how strong they are,
+taxonomy or sequence, not by number. From TACTIC 1.1.0 on, the same data, settings and TACTIC version always give
+the same numbers. The few changes that do affect results are listed, with how strong they are,
 under **Changes that affect your results** in the TACTIC changelog (see below).
 :::
 
