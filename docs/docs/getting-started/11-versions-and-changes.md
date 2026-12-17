@@ -81,6 +81,12 @@ Each project keeps two records of its changes:
 | BiotaWiz | [BiotaWiz changelog](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz/blob/main/BiotaWiz/CHANGELOG.md) | [BiotaWiz releases](https://github.com/TUM-Core-Facility-Microbiome/BiotaWiz/releases) |
 | TACTIC | [TACTIC changelog](https://github.com/MPourjam/TACTIC-Pipeline/blob/main/CHANGELOG.md) | [TACTIC releases](https://github.com/MPourjam/TACTIC-Pipeline/releases) |
 
+:::tip The short version
+[What's new in TACTIC: the short version](https://github.com/MPourjam/TACTIC-Pipeline/blob/main/CHANGELOG_SIMPLE.md)
+sums up each TACTIC version in plain words and says whether you need to do anything. Start there; the full
+changelog has every detail.
+:::
+
 ### How to read the changes for your update
 
 1. Find **your** version (see [Which versions do I have?](#which-versions-do-i-have)) and the **newest** version.
